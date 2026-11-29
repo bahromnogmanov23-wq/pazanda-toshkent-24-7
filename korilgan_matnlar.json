@@ -1,23 +1,5 @@
 [
  {
-  "prefiks": "judaqiziqozingizniyomonqilganingizdatugilgankuningizsanasiga",
-  "sozlar": [
-   "chiqar",
-   "ekan",
-   "juda",
-   "kuningiz",
-   "nima",
-   "ozingizni",
-   "qarangchi",
-   "qilganingizda",
-   "qiziq",
-   "sanasiga",
-   "sizga",
-   "tugilgan",
-   "yomon"
-  ]
- },
- {
   "prefiks": "yaylovchiptasideganqonunqabulqilinishikutilmoqdaekan",
   "sozlar": [
    "boladi",
@@ -13871,6 +13853,41 @@
    "ularni",
    "ushlab",
    "yilgacha"
+  ]
+ },
+ {
+  "prefiks": "shashlikkuyibketmasligiuchunfoydalimaslahatlarshashlikpishirayotganda",
+  "sozlar": [
+   "alanga",
+   "alangada",
+   "aylantirib",
+   "bilan",
+   "biroz",
+   "chetga",
+   "chog",
+   "chogni",
+   "emas",
+   "foydali",
+   "gosht",
+   "ketmasligi",
+   "kotarilsa",
+   "kuyib",
+   "maslahatlar",
+   "mazali",
+   "oling",
+   "pishirayotganda",
+   "pishiring",
+   "shashlik",
+   "shashlikni",
+   "shashlikning",
+   "sixlarni",
+   "tekis",
+   "tomib",
+   "turing",
+   "uchun",
+   "ustida",
+   "vaqti",
+   "yoying"
   ]
  }
 ]

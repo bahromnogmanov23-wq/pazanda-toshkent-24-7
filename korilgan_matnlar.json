@@ -1,39 +1,5 @@
 [
  {
-  "prefiks": "ozgarishikutilayotganalimenttoshkentdagiretsidivistquyonlarmahalliydayjest",
-  "sozlar": [
-   "aliment",
-   "avtobus",
-   "avtomobilni",
-   "ayrimlari",
-   "belgilash",
-   "chiqiladi",
-   "dayjest",
-   "haqda",
-   "ishlab",
-   "jarima",
-   "kutilayotgan",
-   "loyihasi",
-   "mahalliy",
-   "martadan",
-   "maydonchasidan",
-   "miqdorini",
-   "mumkin",
-   "olish",
-   "ortiq",
-   "ozgaradi",
-   "ozgarishi",
-   "prezident",
-   "qarori",
-   "quyonlar",
-   "retsidivist",
-   "tartibi",
-   "toshkentda",
-   "toshkentdagi",
-   "yolovchilarining"
-  ]
- },
- {
   "prefiks": "saunagaborishningbilmaganfoydalariborliginibilarmidingizvideonikorib",
   "sozlar": [
    "batafsil",
@@ -13886,6 +13852,41 @@
    "uchun",
    "unga",
    "yoki"
+  ]
+ },
+ {
+  "prefiks": "tadbirkordanmillionmingaqshdollaritalabqilgansoliqchi",
+  "sozlar": [
+   "aqsh",
+   "berishni",
+   "boshqa",
+   "chiqarish",
+   "dollari",
+   "ishlab",
+   "joylashgan",
+   "korxonaga",
+   "maydoni",
+   "million",
+   "ming",
+   "nomiga",
+   "noturar",
+   "nurafshon",
+   "qilgan",
+   "qurilishi",
+   "rasmiylashtirib",
+   "shahrida",
+   "shaxs",
+   "soliqchi",
+   "tadbirda",
+   "tadbirkordan",
+   "talab",
+   "tegishli",
+   "tezkor",
+   "tsexini",
+   "tugallanmagan",
+   "ushlandi",
+   "vada",
+   "xususiy"
   ]
  }
 ]

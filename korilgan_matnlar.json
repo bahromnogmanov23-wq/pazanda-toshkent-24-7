@@ -1,27 +1,5 @@
 [
  {
-  "prefiks": "ogirmilliytaomlarimizhaqidabilmaganmalumotlarkaloriyagabolgan",
-  "sozlar": [
-   "bilib",
-   "bilmagan",
-   "boladi",
-   "bolgan",
-   "foydali",
-   "haqida",
-   "kaloriyaga",
-   "kelishini",
-   "malumotlar",
-   "milliy",
-   "ogir",
-   "olib",
-   "oling",
-   "ozgarishlarga",
-   "qanday",
-   "tanamizda",
-   "taomlarimiz"
-  ]
- },
- {
   "prefiks": "amerikadayamsharmandabolibboldikaqshdaguruhozbeklarozaro",
   "sozlar": [
    "amerikadayam",
@@ -13867,6 +13845,37 @@
    "videoni",
    "yoqish",
    "yoqmaslik"
+  ]
+ },
+ {
+  "prefiks": "foydalanishgatopshirilmaganuylargaodamlarnikochirganlarjinoiyjavobgarlikkatortiladi",
+  "sozlar": [
+   "belgilangan",
+   "foydalanishga",
+   "fuqarolarning",
+   "javobgarlikka",
+   "jinoiy",
+   "kirishiga",
+   "kochib",
+   "kochirganlar",
+   "kvartirali",
+   "mahrum",
+   "masul",
+   "mumkin",
+   "odamlarni",
+   "ozodlikdan",
+   "qabul",
+   "qilinishi",
+   "qilinmagan",
+   "qoygan",
+   "qurilishi",
+   "shaxslar",
+   "tartibda",
+   "topshirilmagan",
+   "tortiladi",
+   "tugallanmagan",
+   "uylarga",
+   "yoki"
   ]
  }
 ]

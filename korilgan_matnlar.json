@@ -1,29 +1,5 @@
 [
  {
-  "prefiks": "amerikadayamsharmandabolibboldikaqshdaguruhozbeklarozaro",
-  "sozlar": [
-   "amerikadayam",
-   "amerikalik",
-   "aqshda",
-   "ayol",
-   "boldik",
-   "bolib",
-   "guruh",
-   "haroqatlab",
-   "janjallashib",
-   "mushtlashgani",
-   "olib",
-   "ozaro",
-   "ozbeklar",
-   "sharmanda",
-   "sokinganini",
-   "tarmoqqa",
-   "tarqatib",
-   "videoga",
-   "yuboribdi"
-  ]
- },
- {
   "prefiks": "qirgizistondagiprezidentlikpoygasinomzodroyxatgaolindiqirgizistondaprezidentlik",
   "sozlar": [
    "amaldagi",
@@ -13876,6 +13852,24 @@
    "tugallanmagan",
    "uylarga",
    "yoki"
+  ]
+ },
+ {
+  "prefiks": "ozbeklaraslidakimdirushbuvideoniturkqardoshlarimiztalqinida",
+  "sozlar": [
+   "aslida",
+   "boling",
+   "kanaliga",
+   "kimdir",
+   "obuna",
+   "ozbeklar",
+   "qardoshlarimiz",
+   "qiling",
+   "talqinida",
+   "tomosha",
+   "turk",
+   "ushbu",
+   "videoni"
   ]
  }
 ]

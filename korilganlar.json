@@ -1,10 +1,4 @@
 [
- "tg:poytaxt_uz/54822",
- "tg:poytaxt_uz/54823",
- "tg:poytaxt_uz/54824",
- "tg:qoraxabar/176539",
- "tg:qoraxabar/176540",
- "tg:qoraxabar/176541",
  "tg:qoraxabar/176543",
  "tg:qoraxabar/176545",
  "tg:qoraxabar/176546",
@@ -1412,6 +1406,9 @@
  "tg:qoraxabar/178272",
  "tg:qoraxabar/178273",
  "tg:qoraxabar/178274",
+ "tg:qoraxabar/178275",
+ "tg:qoraxabar/178276",
+ "tg:qoraxabar/178277",
  "tg:toshkentliklar/55707",
  "tg:toshkentliklar/55708",
  "tg:toshkentliklar/55709",
@@ -1637,6 +1634,8 @@
  "tg:toshkentliklar/55929",
  "tg:toshkentliklar/55930",
  "tg:toshkentliklar/55931",
+ "tg:toshkentliklar/55932",
+ "tg:toshkentliklar/55933",
  "tg:xabaruzofficial/116111",
  "tg:xabaruzofficial/116112",
  "tg:xabaruzofficial/116113",
@@ -2498,5 +2497,6 @@
  "tg:xabaruzofficial/117000",
  "tg:xabaruzofficial/117001",
  "tg:xabaruzofficial/117002",
- "tg:xabaruzofficial/117003"
+ "tg:xabaruzofficial/117003",
+ "tg:xabaruzofficial/117004"
 ]

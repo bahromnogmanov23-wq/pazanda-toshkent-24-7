@@ -1,25 +1,5 @@
 [
  {
-  "prefiks": "sovuqkunlardaboshkiyimsizyurishmeningitkasalligisoch",
-  "sozlar": [
-   "bosh",
-   "himoyalaning",
-   "kasalligi",
-   "keladi",
-   "kiyimsiz",
-   "kunlarda",
-   "meningit",
-   "olib",
-   "oliftagarchilikni",
-   "soch",
-   "sovuq",
-   "sovuqdan",
-   "tokilishiga",
-   "yigishtirib",
-   "yurish"
-  ]
- },
- {
   "prefiks": "ogirmilliytaomlarimizhaqidabilmaganmalumotlarkaloriyagabolgan",
   "sozlar": [
    "bilib",
@@ -13872,6 +13852,21 @@
    "yili",
    "yogildi",
    "yomgir"
+  ]
+ },
+ {
+  "prefiks": "pavarotnikkechyoqishyoqmaslikbilanbarobarnegadeysizmi",
+  "sozlar": [
+   "barobar",
+   "bilan",
+   "deysizmi",
+   "kech",
+   "koring",
+   "nega",
+   "pavarotnik",
+   "videoni",
+   "yoqish",
+   "yoqmaslik"
   ]
  }
 ]

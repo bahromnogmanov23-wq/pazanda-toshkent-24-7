@@ -1,29 +1,5 @@
 [
  {
-  "prefiks": "tolovgaqobiliyatsizlikishlariagentliginizomitasdiqlandihukumatningnoyabrdagi",
-  "sozlar": [
-   "adliya",
-   "agentligi",
-   "agentligining",
-   "belgilandi",
-   "bilan",
-   "hukumatning",
-   "huquq",
-   "huzuridagi",
-   "ishlari",
-   "majburiyatlari",
-   "maqomi",
-   "nizomi",
-   "noyabrdagi",
-   "qarori",
-   "qobiliyatsizlik",
-   "tasdiqlandi",
-   "tolovga",
-   "vazifalari",
-   "vazirligi"
-  ]
- },
- {
   "prefiks": "davleniyanimauchunkotariladivideonioxirigachakoringbatafsil",
   "sozlar": [
    "batafsil",
@@ -13858,6 +13834,26 @@
    "ulashing",
    "uxlab",
    "yaqinlaringizga"
+  ]
+ },
+ {
+  "prefiks": "googlesaqlanibqolganmalumotlarqidiruvtarixinixavfsizligingizuchun",
+  "sozlar": [
+   "google",
+   "malumotlar",
+   "ochirishni",
+   "oling",
+   "organib",
+   "qanday",
+   "qidiruv",
+   "qolgan",
+   "qoying",
+   "saqlanib",
+   "tarixini",
+   "uchun",
+   "xavfsizligingiz",
+   "yaqinlarga",
+   "yuborib"
   ]
  }
 ]

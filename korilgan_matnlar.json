@@ -1,54 +1,5 @@
 [
  {
-  "prefiks": "yaylovchiptasideganqonunqabulqilinishikutilmoqdaekan",
-  "sozlar": [
-   "boladi",
-   "chipta",
-   "chiptasi",
-   "degan",
-   "degani",
-   "desanglar",
-   "ekan",
-   "endi",
-   "kelish",
-   "kerak",
-   "keyin",
-   "kutilmoqda",
-   "mollarga",
-   "nima",
-   "olish",
-   "orib",
-   "orishga",
-   "qabul",
-   "qilinishi",
-   "qonun",
-   "qoylar",
-   "ruxsat",
-   "sotib",
-   "tolaysiz",
-   "uchun",
-   "uydagi",
-   "yani",
-   "yaylov"
-  ]
- },
- {
-  "prefiks": "poytaxtimizningchilonzortumanidaotkazilgantungireydtadbirlariozbekiston",
-  "sozlar": [
-   "chilonzor",
-   "korsatuvi",
-   "otkazilgan",
-   "ozbekiston",
-   "poytaxtimizning",
-   "reyd",
-   "tadbirlari",
-   "telekanali",
-   "tumanida",
-   "tungi",
-   "vaziyat"
-  ]
- },
- {
   "prefiks": "ozgarishikutilayotganalimenttoshkentdagiretsidivistquyonlarmahalliydayjest",
   "sozlar": [
    "aliment",
@@ -13888,6 +13839,53 @@
    "ustida",
    "vaqti",
    "yoying"
+  ]
+ },
+ {
+  "prefiks": "arxitekturaqurilishlonlaribepul",
+  "sozlar": [
+   "arxitektura",
+   "bepul",
+   "lonlari",
+   "qurilish"
+  ]
+ },
+ {
+  "prefiks": "ozbekistondanoqonuniyishlaganchetelliklargajarimabelgilanadisenat",
+  "sozlar": [
+   "belgilanadi",
+   "bilan",
+   "buzgani",
+   "chet",
+   "elliklarga",
+   "fuqarolarining",
+   "ishlagan",
+   "ishlash",
+   "jarima",
+   "javobgarlikni",
+   "kora",
+   "korsatilmagan",
+   "kuchaytirishga",
+   "kuni",
+   "mamlakatda",
+   "maqulladi",
+   "muddati",
+   "noqonuniy",
+   "noyabr",
+   "otgan",
+   "ozbekistonda",
+   "qaratilgan",
+   "qoidalarini",
+   "qonunni",
+   "ruxsatnoma",
+   "ruxsatnomada",
+   "ruxsatnomasiz",
+   "senat",
+   "shuningdek",
+   "tegishli",
+   "uchun",
+   "unga",
+   "yoki"
   ]
  }
 ]

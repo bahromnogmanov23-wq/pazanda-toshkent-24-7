@@ -1,34 +1,5 @@
 [
  {
-  "prefiks": "avtomobilingizeshiklaridangalatitovushlarchiqayotganbolsaichidatoplanib",
-  "sozlar": [
-   "avtomobilingiz",
-   "balki",
-   "bolishi",
-   "bolsa",
-   "bordir",
-   "chiqarish",
-   "chiqayotgan",
-   "eshiklaridan",
-   "eshikning",
-   "galati",
-   "holat",
-   "ichida",
-   "koring",
-   "mashinangizda",
-   "mumkin",
-   "pastki",
-   "qismidagi",
-   "qolgan",
-   "shunday",
-   "sizning",
-   "tekshirib",
-   "teshiklarini",
-   "toplanib",
-   "tovushlar"
-  ]
- },
- {
   "prefiks": "ozbekistondahavoharoratidarajagachakotariladiendikurtkalarniechsak",
   "sozlar": [
    "bahorning",
@@ -13865,6 +13836,38 @@
    "ukraina",
    "ukrainaga",
    "xavotir"
+  ]
+ },
+ {
+  "prefiks": "chorsuyaqinidaqurilishinshootioldidakamazpiyodanikormay",
+  "sozlar": [
+   "ayol",
+   "bekati",
+   "bosib",
+   "chorsu",
+   "haydovchisi",
+   "hodisadan",
+   "inshooti",
+   "kamaz",
+   "kelib",
+   "ketdi",
+   "kormay",
+   "mashinasi",
+   "metro",
+   "mustaqil",
+   "oldida",
+   "ornidan",
+   "piyodani",
+   "qurilish",
+   "ravishda",
+   "shifoxonaga",
+   "song",
+   "toshkentda",
+   "turgan",
+   "urib",
+   "yaqinida",
+   "yotqizilgan",
+   "yubordi"
   ]
  }
 ]

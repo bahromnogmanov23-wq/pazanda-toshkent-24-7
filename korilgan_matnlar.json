@@ -1,17 +1,5 @@
 [
  {
-  "prefiks": "qorachoyistemolqilganlarqariroqkorinarekan",
-  "sozlar": [
-   "choy",
-   "ekan",
-   "istemol",
-   "korinar",
-   "qariroq",
-   "qilganlar",
-   "qora"
-  ]
- },
- {
   "prefiks": "umumevropaxavfsizligitiziminitalqinqilyaptisiyosatshunoslarputinrossiya",
   "sozlar": [
    "aqsh",
@@ -13908,6 +13896,18 @@
    "suratlarda",
    "tankeriga",
    "zarbasi"
+  ]
+ },
+ {
+  "prefiks": "uydayolgiznahorgioshdayaqinlargayuboribqoyamiz",
+  "sozlar": [
+   "nahorgi",
+   "oshda",
+   "qoyamiz",
+   "uyda",
+   "yaqinlarga",
+   "yolgiz",
+   "yuborib"
   ]
  }
 ]

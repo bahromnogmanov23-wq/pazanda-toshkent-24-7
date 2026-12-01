@@ -1,89 +1,5 @@
 [
  {
-  "prefiks": "agarkonditsioneringizyaxshiisitmayatganbolsatoshkentozbekistonhayotiga",
-  "sozlar": [
-   "agar",
-   "bolsa",
-   "dolzarb",
-   "hayotiga",
-   "isitmayatgan",
-   "konditsioneringiz",
-   "ozbekiston",
-   "toshkent",
-   "xabarlar",
-   "yaxshi"
-  ]
- },
- {
-  "prefiks": "tirikqoldimammochegarachilarningoqlarihayotiniizdanchiqargan",
-  "sozlar": [
-   "2013",
-   "ammo",
-   "askarlar",
-   "birida",
-   "boshqalar",
-   "butun",
-   "chegarachilarning",
-   "chiqargan",
-   "farzandlarini",
-   "hayotini",
-   "hikoyasi",
-   "istardi",
-   "izdan",
-   "kabi",
-   "mehnat",
-   "oilasiga",
-   "oqlari",
-   "ostun",
-   "otgan",
-   "qilib",
-   "qoldim",
-   "quroldan",
-   "sharoit",
-   "tirik",
-   "tunlaridan",
-   "ulgaytirishni",
-   "unga",
-   "ustun",
-   "yaratishni",
-   "yaxshi",
-   "yigit",
-   "yubordi"
-  ]
- },
- {
-  "prefiks": "andijondajudaqalintumansababliikkitareysboshqa",
-  "sozlar": [
-   "9367",
-   "aeroportga",
-   "aeroportlarga",
-   "andijon",
-   "andijonda",
-   "andijonga",
-   "bolgan",
-   "boshqa",
-   "fargonaga",
-   "hy97",
-   "ikkita",
-   "juda",
-   "kerak",
-   "madinadan",
-   "namanganga",
-   "qalin",
-   "qongan",
-   "qonibdi",
-   "qonishi",
-   "reys",
-   "reysi",
-   "sababli",
-   "samolyot",
-   "toshkent",
-   "tuman",
-   "uchgan",
-   "yonaltirilgan"
-  ]
- },
- {
   "prefiks": "zorlikningchegarasibormiyoxudsarsonbolayotganoilakecha",
   "sozlar": [
    "avgust",
@@ -13954,6 +13870,68 @@
    "uchrashdi",
    "xitoy",
    "xitoyda"
+  ]
+ },
+ {
+  "prefiks": "jinpingchenpekindamuzokaraotkazdixitoyshimoliykoreya",
+  "sozlar": [
+   "birgalikda",
+   "chen",
+   "davlat",
+   "fuqarolar",
+   "ikki",
+   "imzolandi",
+   "infratuzilmani",
+   "inning",
+   "jinping",
+   "kelishuv",
+   "koreya",
+   "muzokara",
+   "ortasida",
+   "otkazdi",
+   "pekinda",
+   "pekindagi",
+   "qatnovini",
+   "qiladi",
+   "rivojlantiradi",
+   "shimoliy",
+   "soddalashtirishga",
+   "tashish",
+   "tovar",
+   "transchegaraviy",
+   "uchrashuvida",
+   "xitoy",
+   "xizmat"
+  ]
+ },
+ {
+  "prefiks": "yoldapoygaoynabavariyaqilishditoshkentozbekistonhayotiga",
+  "sozlar": [
+   "avariya",
+   "dolzarb",
+   "hayotiga",
+   "oynab",
+   "ozbekiston",
+   "poyga",
+   "qilishdi",
+   "toshkent",
+   "xabarlar",
+   "yolda"
+  ]
+ },
+ {
+  "prefiks": "aynivaqtdaqamchiqdovonidayogishniboshlaganyaqinlargayuborib",
+  "sozlar": [
+   "ayni",
+   "boshlagan",
+   "dovonida",
+   "ogohlantirib",
+   "qamchiq",
+   "qoyamiz",
+   "vaqtda",
+   "yaqinlarga",
+   "yogishni",
+   "yuborib"
   ]
  }
 ]

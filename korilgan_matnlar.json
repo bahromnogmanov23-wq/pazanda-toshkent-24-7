@@ -1,17 +1,5 @@
 [
  {
-  "prefiks": "insonmazzaqilibuhlashuchunbittaqoida",
-  "sozlar": [
-   "bitta",
-   "inson",
-   "mazza",
-   "qilib",
-   "qoida",
-   "uchun",
-   "uhlash"
-  ]
- },
- {
   "prefiks": "ovqategandankeyinnegaharakatqilmasliksogliquchun",
   "sozlar": [
    "egandan",
@@ -14057,6 +14045,21 @@
    "xalqaro",
    "yaqinlarga",
    "yili"
+  ]
+ },
+ {
+  "prefiks": "kuchliqismturkiyaxitoypokistonyokiozbekistonkimning",
+  "sozlar": [
+   "kimning",
+   "kuchlari",
+   "kuchli",
+   "maxsus",
+   "ozbekiston",
+   "pokiston",
+   "qism",
+   "turkiya",
+   "xitoy",
+   "yoki"
   ]
  }
 ]

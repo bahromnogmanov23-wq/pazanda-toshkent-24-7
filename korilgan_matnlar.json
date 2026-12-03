@@ -1,19 +1,5 @@
 [
  {
-  "prefiks": "ovqategandankeyinnegaharakatqilmasliksogliquchun",
-  "sozlar": [
-   "egandan",
-   "harakat",
-   "keyin",
-   "nega",
-   "ovqat",
-   "qilmaslik",
-   "sogliq",
-   "uchun",
-   "zararli"
-  ]
- },
- {
   "prefiks": "sharoitidaozishuchundietologdanfoydalioltingatengtavsiya",
   "sozlar": [
    "dietologdan",
@@ -14060,6 +14046,23 @@
    "turkiya",
    "xitoy",
    "yoki"
+  ]
+ },
+ {
+  "prefiks": "tomoqogriginibittadadavolaydiganusulvideoniozingizgasaqlab",
+  "sozlar": [
+   "bittada",
+   "davolaydigan",
+   "ogrigini",
+   "oling",
+   "ozingizga",
+   "qoying",
+   "saqlab",
+   "tomoq",
+   "usul",
+   "videoni",
+   "yaqinlarga",
+   "yuborib"
   ]
  }
 ]

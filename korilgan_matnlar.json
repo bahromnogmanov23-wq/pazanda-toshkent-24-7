@@ -1,41 +1,5 @@
 [
  {
-  "prefiks": "sunnatningfoydalariotiribichayotganingizdajismingizdanzararlimoddalarchiqib",
-  "sozlar": [
-   "bilan",
-   "bolib",
-   "buyrak",
-   "chiqib",
-   "ekan",
-   "ekansiz",
-   "foydalari",
-   "ichayotganingizda",
-   "insulin",
-   "jismingizdan",
-   "ketar",
-   "kislorod",
-   "marta",
-   "moddalar",
-   "nafas",
-   "olganingizda",
-   "olib",
-   "otirib",
-   "qatorida",
-   "safar",
-   "shularning",
-   "sunnatning",
-   "suvni",
-   "tananingizga",
-   "tashqariga",
-   "toshlari",
-   "toxtab",
-   "xavodan",
-   "xaydalar",
-   "yuborar",
-   "zararli"
-  ]
- },
- {
   "prefiks": "mandarinegandahushyorbolingmandarinningichidanqurtchiqyapti",
   "sozlar": [
    "boling",
@@ -14044,6 +14008,15 @@
    "unda",
    "yaqinlarga",
    "yuborib"
+  ]
+ },
+ {
+  "prefiks": "vatanuchunmillatuchunxalquchun",
+  "sozlar": [
+   "millat",
+   "uchun",
+   "vatan",
+   "xalq"
   ]
  }
 ]

@@ -1,19 +1,5 @@
 [
  {
-  "prefiks": "hozirgimotivatorlarmanaishniqandayboshlayyaptiyaqinlargayuborib",
-  "sozlar": [
-   "boshlayyapti",
-   "hozirgi",
-   "ishni",
-   "mana",
-   "motivatorlar",
-   "qanday",
-   "qoyamiz",
-   "yaqinlarga",
-   "yuborib"
-  ]
- },
- {
   "prefiks": "jigardagixaflimijigardatoplanishiqorinningshishigaunidagiazolarning",
   "sozlar": [
    "azolarning",
@@ -13990,6 +13976,43 @@
    "yana",
    "yogishi",
    "yomgir"
+  ]
+ },
+ {
+  "prefiks": "britaniyadayoshgatolmaganlarijtimoiytarmoqlardanfoydalanishitaqiqlanmoqdaqanday",
+  "sozlar": [
+   "2027",
+   "akkauntga",
+   "bazi",
+   "bolalarga",
+   "bolgan",
+   "bolish",
+   "boshlab",
+   "britaniya",
+   "britaniyada",
+   "buyuk",
+   "ekspertlar",
+   "foydalanishi",
+   "hamon",
+   "hukumati",
+   "ijtimoiy",
+   "ishlaydi",
+   "javobsiz",
+   "kichik",
+   "maydan",
+   "qanday",
+   "qator",
+   "qolayotganini",
+   "savollar",
+   "takidlashmoqda",
+   "taqiqlanishini",
+   "taqiqlanmoqda",
+   "tarmoqlarda",
+   "tarmoqlardan",
+   "tasdiqladi",
+   "tolmaganlar",
+   "yoshdan",
+   "yoshga"
   ]
  }
 ]

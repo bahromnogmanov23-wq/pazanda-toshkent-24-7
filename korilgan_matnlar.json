@@ -1,24 +1,5 @@
 [
  {
-  "prefiks": "latviyalikyoshlitadbirkorsuniyintellektboshqaradiganqanotliraketalar",
-  "sozlar": [
-   "boshqaradigan",
-   "dollar",
-   "intellekt",
-   "investitsiya",
-   "latviyalik",
-   "ming",
-   "oldi",
-   "qanotli",
-   "raketalar",
-   "startapi",
-   "suniy",
-   "tadbirkor",
-   "uchun",
-   "yoshli"
-  ]
- },
- {
   "prefiks": "banknotlariyangilanishihaqidagixabarlarvahimagasababbolmoqdaaslida",
   "sozlar": [
    "2027",
@@ -13951,6 +13932,43 @@
    "yoqaman",
    "yoqib",
    "yubordi"
+  ]
+ },
+ {
+  "prefiks": "yangiaksiyasichegirmatayyorgarlikniyangiyildayangikuch",
+  "sozlar": [
+   "1000",
+   "aksiyasi",
+   "beradi",
+   "bilan",
+   "biologiya",
+   "boshlang",
+   "chegirma",
+   "fanda",
+   "fizika",
+   "istalgan",
+   "kimyo",
+   "kuch",
+   "matematika",
+   "oddiy",
+   "onlayn",
+   "repetitor",
+   "savolni",
+   "shaxsiy",
+   "sizning",
+   "tarix",
+   "tayyorgarlikni",
+   "test",
+   "tilda",
+   "tili",
+   "tugmasi",
+   "tushunmadim",
+   "tushuntirib",
+   "ustozingiz",
+   "vaqtda",
+   "yangi",
+   "yilda",
+   "yoningizda"
   ]
  }
 ]

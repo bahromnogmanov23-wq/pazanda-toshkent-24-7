@@ -1,42 +1,5 @@
 [
  {
-  "prefiks": "toshkentviloyatidaharakatixavfsizligixodimlariortasidaoquvmashgulotlari",
-  "sozlar": [
-   "2026",
-   "asosida",
-   "birinchi",
-   "chinoz",
-   "chirchiq",
-   "etildi",
-   "farmoyishi",
-   "harakati",
-   "hududida",
-   "ichki",
-   "iibb",
-   "ishlar",
-   "mashgulotlari",
-   "mintaqaviy",
-   "oktyabrdagi",
-   "oquv",
-   "orinbosarining",
-   "ortasida",
-   "ozbekiston",
-   "quyi",
-   "respublikasi",
-   "sonli",
-   "tashkil",
-   "toshkent",
-   "tumanlari",
-   "vaziri",
-   "viloyati",
-   "viloyatida",
-   "xavfsizligi",
-   "xodimlari",
-   "yangiyol",
-   "zangiota"
-  ]
- },
- {
   "prefiks": "yashnoboddayoshlibolaqavatliuydantushibketdikecha",
   "sozlar": [
    "bola",
@@ -13959,6 +13922,28 @@
    "yollarni",
    "yopib",
    "zaborlar"
+  ]
+ },
+ {
+  "prefiks": "labodagishumaxerqolgandafuranitagidaqolibgijimlanibketardi",
+  "sozlar": [
+   "aybdor",
+   "bilan",
+   "boldi",
+   "erda",
+   "furani",
+   "gijimlanib",
+   "jabr",
+   "ketardi",
+   "korgan",
+   "labo",
+   "labodagi",
+   "qolgan",
+   "qolganda",
+   "qolib",
+   "qutulib",
+   "shumaxer",
+   "tagida"
   ]
  }
 ]

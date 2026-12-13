@@ -1,35 +1,5 @@
 [
  {
-  "prefiks": "yashnoboddayoshlibolaqavatliuydantushibketdikecha",
-  "sozlar": [
-   "bola",
-   "bolajonga",
-   "bolimida",
-   "davolanmoqda",
-   "hozirda",
-   "jonlantirish",
-   "kecha",
-   "ketdi",
-   "ketgan",
-   "ketishini",
-   "malum",
-   "qavatli",
-   "qilinishicha",
-   "shifoxonaning",
-   "sogayib",
-   "sonli",
-   "tezroq",
-   "tilaymiz",
-   "tomidan",
-   "tumanida",
-   "tushib",
-   "uydan",
-   "yashnobod",
-   "yashnobodda",
-   "yoshli"
-  ]
- },
- {
   "prefiks": "xitoyningurumchishahridakuchlidovulkuzatildishamoltezligi",
   "sozlar": [
    "dovul",
@@ -13944,6 +13914,16 @@
    "qutulib",
    "shumaxer",
    "tagida"
+  ]
+ },
+ {
+  "prefiks": "sindarovlarninguyidabunaqasinihechkormagansiz",
+  "sozlar": [
+   "bunaqasini",
+   "hech",
+   "kormagansiz",
+   "sindarovlarning",
+   "uyida"
   ]
  }
 ]

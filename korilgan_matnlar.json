@@ -1,41 +1,5 @@
 [
  {
-  "prefiks": "vetnamdagikafedaportlashkishihalokboldivetnampoytaxti",
-  "sozlar": [
-   "ayni",
-   "birida",
-   "boldi",
-   "halok",
-   "hodisa",
-   "hududni",
-   "ishlarini",
-   "jarohatlandi",
-   "kafeda",
-   "kafelardan",
-   "kishi",
-   "nafardan",
-   "odam",
-   "olib",
-   "oqibatida",
-   "ortiq",
-   "ostida",
-   "paytda",
-   "portlash",
-   "portlashi",
-   "poytaxti",
-   "qolgan",
-   "qutqaruvchilar",
-   "shahridagi",
-   "sodir",
-   "tekshirish",
-   "tozalash",
-   "vayronalar",
-   "vetnam",
-   "vetnamdagi",
-   "xanoy"
-  ]
- },
- {
   "prefiks": "maktabgayillikmajburiytayyorlovumumiyortatalimningdastlabki",
   "sozlar": [
    "belgilanishi",
@@ -14011,6 +13975,34 @@
    "ushbu",
    "xonadonga",
    "yuborib"
+  ]
+ },
+ {
+  "prefiks": "toshkentdachirchiqdaryosiboyidaqavatlibinolarqurishgaruxsat",
+  "sozlar": [
+   "berilishi",
+   "binolar",
+   "boyida",
+   "boyidagi",
+   "chiqarishni",
+   "chirchiq",
+   "daryo",
+   "daryosi",
+   "dekabrgacha",
+   "hokimligi",
+   "hududlarni",
+   "hujjat",
+   "konservatsiya",
+   "muhokamada",
+   "mumkin",
+   "poytaxt",
+   "qavatli",
+   "qildi",
+   "qurishga",
+   "ruxsat",
+   "taklif",
+   "toshkentda",
+   "zonasidan"
   ]
  }
 ]

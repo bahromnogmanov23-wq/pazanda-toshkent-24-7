@@ -1,26 +1,5 @@
 [
  {
-  "prefiks": "javohirsindorovgukeshdommarajubugunjahontojiuchun",
-  "sozlar": [
-   "barcha",
-   "bilan",
-   "boshlanadi",
-   "bugun",
-   "dommaraju",
-   "gukesh",
-   "jahon",
-   "javohir",
-   "kurash",
-   "partiyalar",
-   "sindorov",
-   "soat",
-   "toji",
-   "toshkent",
-   "uchun",
-   "vaqti"
-  ]
- },
- {
   "prefiks": "turkiyasuperligasitopurarlaripoygasidashomurodovsalohgaetiboldi",
   "sozlar": [
    "burilish",
@@ -13995,6 +13974,23 @@
    "yaqinida",
    "zaporoje",
    "zarba"
+  ]
+ },
+ {
+  "prefiks": "oddiymashqlarfarzandingizniboshqabolalargaqaragandaanchafaol",
+  "sozlar": [
+   "ancha",
+   "bolalarga",
+   "boshqa",
+   "faol",
+   "farzandingizni",
+   "mashqlar",
+   "oddiy",
+   "qaraganda",
+   "qiladi",
+   "qoying",
+   "yaqinlarga",
+   "yuborib"
   ]
  }
 ]

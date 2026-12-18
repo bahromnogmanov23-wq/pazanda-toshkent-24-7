@@ -1,39 +1,5 @@
 [
  {
-  "prefiks": "derazalarniyopingtoshkentyanauchtaviloyatdakuchlishamol",
-  "sozlar": [
-   "boronlari",
-   "bugun",
-   "chang",
-   "derazalarni",
-   "etishi",
-   "gacha",
-   "havoda",
-   "jizzax",
-   "kontsentratsiyasi",
-   "kotarilishiga",
-   "kuchli",
-   "kuni",
-   "kuzatilishi",
-   "miqdorda",
-   "mumkin",
-   "noyabr",
-   "samarqand",
-   "shamol",
-   "sirdaryo",
-   "soat",
-   "tezligi",
-   "toshkent",
-   "uchta",
-   "viloyatda",
-   "viloyatlarida",
-   "yana",
-   "yoping",
-   "zararli",
-   "zarrachalari"
-  ]
- },
- {
   "prefiks": "javohirsindorovgukeshdommarajubugunjahontojiuchun",
   "sozlar": [
    "barcha",
@@ -14009,6 +13975,26 @@
    "uchun",
    "yoshlarga",
    "yoshlarning"
+  ]
+ },
+ {
+  "prefiks": "zaporojeviloyatidagibalochniykoprigiyaqinidagerangerandronu",
+  "sozlar": [
+   "balochniy",
+   "berdi",
+   "dronu",
+   "geran",
+   "guruhiga",
+   "havo",
+   "hujumidan",
+   "koprigi",
+   "kuchli",
+   "mobil",
+   "mudofaa",
+   "viloyatidagi",
+   "yaqinida",
+   "zaporoje",
+   "zarba"
   ]
  }
 ]

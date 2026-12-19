@@ -1,14 +1,5 @@
 [
  {
-  "prefiks": "yangisidanyanabiznesgoya",
-  "sozlar": [
-   "biznes",
-   "goya",
-   "yana",
-   "yangisidan"
-  ]
- },
- {
   "prefiks": "hovlidabolalarkulgisiyangrasinbugunyurtimizboylabqurilish",
   "sozlar": [
    "1018",
@@ -14005,6 +13996,20 @@
    "tolamaganlarga",
    "uchun",
    "video"
+  ]
+ },
+ {
+  "prefiks": "navoyiviloyatixatirchitumanilangartoglaridakanaligaobuna",
+  "sozlar": [
+   "boling",
+   "kanaliga",
+   "langar",
+   "navoyi",
+   "obuna",
+   "toglarida",
+   "tumani",
+   "viloyati",
+   "xatirchi"
   ]
  }
 ]

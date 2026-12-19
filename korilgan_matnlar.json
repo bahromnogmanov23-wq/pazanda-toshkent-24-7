@@ -1,30 +1,5 @@
 [
  {
-  "prefiks": "maktabgayillikmajburiytayyorlovumumiyortatalimningdastlabki",
-  "sozlar": [
-   "belgilanishi",
-   "bolalarni",
-   "bosqichi",
-   "dastlabki",
-   "etib",
-   "kiritish",
-   "majburiy",
-   "maktabga",
-   "mumkin",
-   "nazarda",
-   "orta",
-   "ozbekistonda",
-   "talim",
-   "talimning",
-   "tayyorlashni",
-   "tayyorlov",
-   "tizimiga",
-   "tutilmoqda",
-   "umumiy",
-   "yillik"
-  ]
- },
- {
   "prefiks": "yangisidanyanabiznesgoya",
   "sozlar": [
    "biznes",
@@ -14003,6 +13978,33 @@
    "taklif",
    "toshkentda",
    "zonasidan"
+  ]
+ },
+ {
+  "prefiks": "uchuntolamaganlargaqandaychorakoriladiozsuvtaminotmaxsuskorsatuv",
+  "sozlar": [
+   "belgilanadi",
+   "berdi",
+   "chora",
+   "daromad",
+   "ichimlik",
+   "javob",
+   "koriladi",
+   "korsatuv",
+   "korxonalar",
+   "maxsus",
+   "mutaxassislar",
+   "oladi",
+   "ozsuvtaminot",
+   "qancha",
+   "qanday",
+   "savollarga",
+   "sotishdan",
+   "suvi",
+   "tariflari",
+   "tolamaganlarga",
+   "uchun",
+   "video"
   ]
  }
 ]

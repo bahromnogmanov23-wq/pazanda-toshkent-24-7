@@ -1,44 +1,5 @@
 [
  {
-  "prefiks": "hovlidabolalarkulgisiyangrasinbugunyurtimizboylabqurilish",
-  "sozlar": [
-   "1018",
-   "aholi",
-   "allaqachon",
-   "barpo",
-   "bolalar",
-   "boylab",
-   "bugun",
-   "dastur",
-   "davlat",
-   "doirasida",
-   "etilmoqda",
-   "foydalanishiga",
-   "hovlida",
-   "hovlilari",
-   "kommunal",
-   "kulgisi",
-   "maqsadlar",
-   "maydoncha",
-   "maydonchalari",
-   "obodonlashtirilib",
-   "ortigi",
-   "qavatli",
-   "qurilish",
-   "qurilmoqda",
-   "sport",
-   "tomonidan",
-   "topshirildi",
-   "uchun",
-   "ularning",
-   "uylar",
-   "vazirligi",
-   "xojaligi",
-   "yangrasin",
-   "yurtimiz"
-  ]
- },
- {
   "prefiks": "isroilgazodaxodiminioldirdihuangnvidiaqaytdidayjesti",
   "sozlar": [
    "agentligi",
@@ -14010,6 +13971,19 @@
    "tumani",
    "viloyati",
    "xatirchi"
+  ]
+ },
+ {
+  "prefiks": "kuyovbolayogsabolsabaribiruylanamandeganekan",
+  "sozlar": [
+   "baribir",
+   "bola",
+   "bolsa",
+   "degan",
+   "ekan",
+   "kuyov",
+   "uylanaman",
+   "yogsa"
   ]
  }
 ]

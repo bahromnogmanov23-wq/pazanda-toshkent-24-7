@@ -1,20 +1,5 @@
 [
  {
-  "prefiks": "dangasalaruchunmatematikadahisoblashusuliorganibolingkerak",
-  "sozlar": [
-   "bolib",
-   "dangasalar",
-   "hisoblash",
-   "kerak",
-   "matematikada",
-   "oling",
-   "organib",
-   "qoladi",
-   "uchun",
-   "usuli"
-  ]
- },
- {
   "prefiks": "eriniqiluvchitoifadagiayollarbatafsilvideodabiliboling",
   "sozlar": [
    "ayollar",
@@ -13978,6 +13963,23 @@
    "ukol",
    "ukolni",
    "yuborilsa"
+  ]
+ },
+ {
+  "prefiks": "dostlarbizninimaushlabturibditoqqayogibdihamma",
+  "sozlar": [
+   "bizchi",
+   "bizni",
+   "chiqamiz",
+   "chiqibdi",
+   "dostlar",
+   "hamma",
+   "nima",
+   "qachon",
+   "toqqa",
+   "turibdi",
+   "ushlab",
+   "yogibdi"
   ]
  }
 ]

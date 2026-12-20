@@ -1,24 +1,5 @@
 [
  {
-  "prefiks": "eriniqiluvchitoifadagiayollarbatafsilvideodabiliboling",
-  "sozlar": [
-   "ayollar",
-   "ayollarga",
-   "batafsil",
-   "bilib",
-   "boling",
-   "erini",
-   "kanaliga",
-   "obuna",
-   "oling",
-   "qiluvchi",
-   "qoyamiz",
-   "toifadagi",
-   "videoda",
-   "yuborib"
-  ]
- },
- {
   "prefiks": "ertanikohhomiladorlikniyashirganlargajarimabelgilanishimumkinozbekistonda",
   "sozlar": [
    "belgilanishi",
@@ -13980,6 +13961,25 @@
    "turibdi",
    "ushlab",
    "yogibdi"
+  ]
+ },
+ {
+  "prefiks": "isroildanetanyahutarafdorlarinamoyishgachiqmoqdanetanyahuningtarafdorlarigavideomurojaat",
+  "sozlar": [
+   "chaqirgan",
+   "chiqmoqda",
+   "galabaga",
+   "isroilda",
+   "kurashishga",
+   "namoyishga",
+   "netanyahu",
+   "netanyahuning",
+   "qadar",
+   "tarafdorlari",
+   "tarafdorlariga",
+   "ularni",
+   "videomurojaat",
+   "yollab"
   ]
  }
 ]

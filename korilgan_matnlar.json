@@ -1,34 +1,5 @@
 [
  {
-  "prefiks": "isroiljanubiylivangayangizarbalarberdilivanmanbalari",
-  "sozlar": [
-   "aholi",
-   "atrofi",
-   "berdi",
-   "bergan",
-   "berishicha",
-   "hamda",
-   "harbiy",
-   "havo",
-   "hududiga",
-   "isroil",
-   "janubidagi",
-   "janubiy",
-   "kabrixa",
-   "kuchlari",
-   "livan",
-   "livanga",
-   "manbalari",
-   "punkti",
-   "saluki",
-   "vodi",
-   "xabar",
-   "yangi",
-   "zarbalar",
-   "zarbalari"
-  ]
- },
- {
   "prefiks": "kambagallikdanqachonqandayqutulamizislomdauyidahaftalikoziq",
   "sozlar": [
    "dangal",
@@ -13991,6 +13962,41 @@
    "ushbu",
    "vaqtdir",
    "yaxshilik"
+  ]
+ },
+ {
+  "prefiks": "qirgizistondagrippsababbarchatalimmuassasalaridadarslartoxtatildi",
+  "sozlar": [
+   "aniqlangan",
+   "barcha",
+   "darslar",
+   "dekabr",
+   "etilishicha",
+   "gripp",
+   "hafta",
+   "holati",
+   "ichida",
+   "infektsiyalar",
+   "kasallanish",
+   "keskin",
+   "kollej",
+   "kopayishi",
+   "kunlari",
+   "maktab",
+   "mamlakatda",
+   "muassasalarida",
+   "oliy",
+   "oqish",
+   "otkir",
+   "qayd",
+   "qirgizistonda",
+   "respirator",
+   "sabab",
+   "sababli",
+   "talim",
+   "toxtatiladi",
+   "toxtatildi",
+   "virusli"
   ]
  }
 ]

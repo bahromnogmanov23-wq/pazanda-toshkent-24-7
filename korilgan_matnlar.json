@@ -1,24 +1,5 @@
 [
  {
-  "prefiks": "chetavtomobillariningozbekistondabolishmuddatikundankungauzaytiriladi",
-  "sozlar": [
-   "avtomobillarining",
-   "bojxona",
-   "bolish",
-   "chet",
-   "kechiktirib",
-   "kundan",
-   "kunga",
-   "muddati",
-   "oshiriladi",
-   "ozbekistonda",
-   "shuningdek",
-   "tolash",
-   "tolovlarini",
-   "uzaytiriladi"
-  ]
- },
- {
   "prefiks": "yangichavirustarqalmoqdaningkompyuterversiyasiwindowsuchun",
   "sozlar": [
    "beruvchi",
@@ -13966,6 +13947,21 @@
    "temirdan",
    "toshdan",
    "uyida"
+  ]
+ },
+ {
+  "prefiks": "mirzoulugbektumanidayollarmuzdantozalanmoqdatelegramfacebook",
+  "sozlar": [
+   "facebook",
+   "instagram",
+   "mirzo",
+   "muzdan",
+   "telegram",
+   "tozalanmoqda",
+   "tumanida",
+   "ulugbek",
+   "yollar",
+   "youtube"
   ]
  }
 ]

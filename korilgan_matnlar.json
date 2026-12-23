@@ -1,39 +1,5 @@
 [
  {
-  "prefiks": "chilonzordagianhorkanaliboyidayangisayilgohtashkiletilmoqda",
-  "sozlar": [
-   "2027",
-   "anhor",
-   "bolgan",
-   "boyida",
-   "bunyodkor",
-   "chilonzor",
-   "chilonzordagi",
-   "daraxt",
-   "doirasida",
-   "ekiladi",
-   "etilmoqda",
-   "kanali",
-   "kanalining",
-   "kilometrlik",
-   "kochasidan",
-   "kochasigacha",
-   "koprik",
-   "loyiha",
-   "naqqoshlik",
-   "ortiq",
-   "piyodalar",
-   "qismida",
-   "quriladi",
-   "sayilgoh",
-   "tashkil",
-   "tumanidagi",
-   "uchta",
-   "veloyolaklar",
-   "yangi"
-  ]
- },
- {
   "prefiks": "kottaodamningqilayotganishiniqaranguyatemasmi",
   "sozlar": [
    "emasmi",
@@ -13984,6 +13950,21 @@
    "vitaliy",
    "yonib",
    "zarba"
+  ]
+ },
+ {
+  "prefiks": "toshkentdanolisdazilzilaberdisilkinishinamanganviloyatininguchta",
+  "sozlar": [
+   "berdi",
+   "namangan",
+   "olisda",
+   "sezildi",
+   "silkinishi",
+   "toshkentdan",
+   "tumanida",
+   "uchta",
+   "viloyatining",
+   "zilzila"
   ]
  }
 ]

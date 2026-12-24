@@ -1,32 +1,5 @@
 [
  {
-  "prefiks": "isitmasikotarilibketganbolanitezdaisitmadantushirishusuli",
-  "sozlar": [
-   "analgin",
-   "bitta",
-   "bolalarga",
-   "bolani",
-   "bolasi",
-   "bolgan",
-   "borlarga",
-   "buni",
-   "isitmadan",
-   "isitmasi",
-   "ketgan",
-   "kotarilib",
-   "qilish",
-   "qoshimcha",
-   "taqiqlandi",
-   "tezda",
-   "tushirish",
-   "ukolini",
-   "usuli",
-   "yosh",
-   "yoshgacha",
-   "yuboring"
-  ]
- },
- {
   "prefiks": "ozbekistoningliztilinibilishboyichajudapastdarajadagi",
   "sozlar": [
    "ammo",
@@ -14004,6 +13977,35 @@
    "viloyatida",
    "virusli",
    "yondashish"
+  ]
+ },
+ {
+  "prefiks": "salomqahratonsalomminusdarajasovuqkunlarbugun",
+  "sozlar": [
+   "boshlab",
+   "boshlanadi",
+   "boshlandi",
+   "bugun",
+   "chillasi",
+   "daraja",
+   "darajada",
+   "dekabrdan",
+   "endi",
+   "izgirin",
+   "kunlar",
+   "minus",
+   "ozbekistonda",
+   "qahraton",
+   "qish",
+   "qoyamiz",
+   "rasman",
+   "salom",
+   "sovuq",
+   "suradi",
+   "xukm",
+   "yaqinlarga",
+   "yogiga",
+   "yuborib"
   ]
  }
 ]

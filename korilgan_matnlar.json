@@ -1,30 +1,5 @@
 [
  {
-  "prefiks": "diqqatyuragiboshlarvideonikormasinoshqozonitinmaybezovta",
-  "sozlar": [
-   "bezovta",
-   "boshlar",
-   "bularni",
-   "davolash",
-   "diqqat",
-   "emas",
-   "endi",
-   "eshiting",
-   "gastrit",
-   "keyingi",
-   "kormasin",
-   "muammo",
-   "ogirliklar",
-   "oshqozoni",
-   "ovqatdan",
-   "qiladiganlar",
-   "tinmay",
-   "videoni",
-   "yazva",
-   "yuragi"
-  ]
- },
- {
   "prefiks": "isitmasikotarilibketganbolanitezdaisitmadantushirishusuli",
   "sozlar": [
    "analgin",
@@ -13991,6 +13966,44 @@
    "uning",
    "viza",
    "yuqori"
+  ]
+ },
+ {
+  "prefiks": "toshkentviloyatidaaholigagrippdanogohlantirishberildigrippotkir",
+  "sozlar": [
+   "aholiga",
+   "amal",
+   "beparvo",
+   "berildi",
+   "bilan",
+   "bolmaslik",
+   "boshqarmasi",
+   "choralariga",
+   "ehtiyot",
+   "fuqarolardan",
+   "gripp",
+   "grippdan",
+   "infektsiyalar",
+   "kasallikka",
+   "kuchayayotgani",
+   "masuliyat",
+   "murojaat",
+   "ogohlantirish",
+   "otkir",
+   "qildi",
+   "qilish",
+   "respirator",
+   "sababli",
+   "salomatlikka",
+   "saqlash",
+   "sogliqni",
+   "soralmoqda",
+   "tarqalishi",
+   "toshkent",
+   "viloyati",
+   "viloyatida",
+   "virusli",
+   "yondashish"
   ]
  }
 ]

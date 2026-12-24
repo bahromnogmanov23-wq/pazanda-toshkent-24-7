@@ -1,17 +1,5 @@
 [
  {
-  "prefiks": "kottaodamningqilayotganishiniqaranguyatemasmi",
-  "sozlar": [
-   "emasmi",
-   "ishini",
-   "kotta",
-   "odamning",
-   "qarang",
-   "qilayotgan",
-   "uyat"
-  ]
- },
- {
   "prefiks": "diqqatyuragiboshlarvideonikormasinoshqozonitinmaybezovta",
   "sozlar": [
    "bezovta",
@@ -13965,6 +13953,44 @@
    "uchta",
    "viloyatining",
    "zilzila"
+  ]
+ },
+ {
+  "prefiks": "qozogistonchetelliklaruchunoltinvizajoriyqilmoqda",
+  "sozlar": [
+   "alohida",
+   "apreldagi",
+   "azolari",
+   "chet",
+   "dekabr",
+   "egasi",
+   "elliklar",
+   "farmonida",
+   "ishlay",
+   "joriy",
+   "kuni",
+   "malakali",
+   "mamlakat",
+   "moljallangan",
+   "mutaxassislarga",
+   "oila",
+   "oladi",
+   "oltin",
+   "parlamenti",
+   "prezidentning",
+   "qabul",
+   "qildi",
+   "qilmoqda",
+   "qonunni",
+   "qozogiston",
+   "ruxsatnomasiz",
+   "sarmoyadorlar",
+   "tadbirkorlar",
+   "uchun",
+   "ularni",
+   "uning",
+   "viza",
+   "yuqori"
   ]
  }
 ]

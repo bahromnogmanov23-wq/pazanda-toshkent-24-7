@@ -1,28 +1,5 @@
 [
  {
-  "prefiks": "sayoxatniyoshgachaqilibolingxattoparijyoqmayqoladi",
-  "sozlar": [
-   "boladi",
-   "bolmaydi",
-   "keyin",
-   "lekin",
-   "oling",
-   "parij",
-   "qilib",
-   "qoladi",
-   "qoling",
-   "qoyamiz",
-   "quvvatingiz",
-   "sayoxatni",
-   "ulgurib",
-   "xatto",
-   "yaqinlarga",
-   "yoqmay",
-   "yoshgacha",
-   "yuborib"
-  ]
- },
- {
   "prefiks": "deputatlarchiqindilarniboshqarishtiziminiorgandichiqindilartogrisidaqonun",
   "sozlar": [
    "boshqarish",
@@ -14001,6 +13978,35 @@
    "uning",
    "vafot",
    "xastalik"
+  ]
+ },
+ {
+  "prefiks": "uyigabegonabolganguruhnogironionasidanqolganuyda",
+  "sozlar": [
+   "begona",
+   "bolgan",
+   "guruh",
+   "ijarada",
+   "kenjaeva",
+   "nigora",
+   "nogironi",
+   "nomiga",
+   "olmay",
+   "olmayapti",
+   "onasi",
+   "onasidan",
+   "otkaza",
+   "qilgan",
+   "qolgan",
+   "sariosiyolik",
+   "sotix",
+   "toshkentda",
+   "uyda",
+   "uyiga",
+   "uyni",
+   "vasiyat",
+   "yashamoqda",
+   "yashay"
   ]
  }
 ]

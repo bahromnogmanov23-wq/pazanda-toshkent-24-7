@@ -1,34 +1,5 @@
 [
  {
-  "prefiks": "deputatlarchiqindilarniboshqarishtiziminiorgandichiqindilartogrisidaqonun",
-  "sozlar": [
-   "boshqarish",
-   "chiqindilar",
-   "chiqindilarni",
-   "deputatlar",
-   "deputatlari",
-   "faoliyatini",
-   "ikkinchi",
-   "jarayonida",
-   "loyihasini",
-   "majlis",
-   "muassasalari",
-   "oliy",
-   "oqishga",
-   "organdi",
-   "palatasi",
-   "qonun",
-   "qonunchilik",
-   "shahridagi",
-   "tayyorlash",
-   "tizimi",
-   "tizimini",
-   "togrisida",
-   "toshkent",
-   "viloyati"
-  ]
- },
- {
   "prefiks": "zelenskiygripenqiruvchisamolyotlariyanvargachaukrainadapaydoboladi",
   "sozlar": [
    "boladi",
@@ -14007,6 +13978,29 @@
    "vasiyat",
    "yashamoqda",
    "yashay"
+  ]
+ },
+ {
+  "prefiks": "bugundekabryaqinlargasovgalarulashishkunibugungikunni",
+  "sozlar": [
+   "bilan",
+   "bugun",
+   "bugungi",
+   "dekabr",
+   "dostlaringiz",
+   "farzandingiz",
+   "juftingiz",
+   "kuni",
+   "kunni",
+   "onangiz",
+   "otkazing",
+   "qarindoshlaringiz",
+   "sovgalar",
+   "tarqatish",
+   "uchun",
+   "ulashish",
+   "yaqinlarga",
+   "yaqinlaringizga"
   ]
  }
 ]

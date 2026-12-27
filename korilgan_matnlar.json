@@ -1,31 +1,5 @@
 [
  {
-  "prefiks": "ohangaronyolidamudhishavariyasodirbolganiaytilmoqdaohangaron",
-  "sozlar": [
-   "avariya",
-   "aytilmoqda",
-   "bolgani",
-   "boshqaruvini",
-   "cobalt",
-   "daraxtga",
-   "etgani",
-   "haydovchi",
-   "ichidagi",
-   "mashina",
-   "mashinasi",
-   "mudhish",
-   "natijasida",
-   "ohangaron",
-   "oqibatda",
-   "sodir",
-   "urilibdi",
-   "vafot",
-   "yolida",
-   "yolovchilar",
-   "yoqotishi"
-  ]
- },
- {
   "prefiks": "aqshkongressmenlaridanguruhiputinnimamlakatgakiritmasliknisoradikongressmenlar",
   "sozlar": [
    "aqsh",
@@ -14019,6 +13993,32 @@
    "xizmatlari",
    "yanvardan",
    "yuzasidan"
+  ]
+ },
+ {
+  "prefiks": "chenminggayaqinharbiybilanulkanjamoaviysuratga",
+  "sozlar": [
+   "bilan",
+   "changi",
+   "chen",
+   "harbiy",
+   "jamoaviy",
+   "majmuasining",
+   "marosimida",
+   "mingga",
+   "ochilish",
+   "olingan",
+   "pukpxotxesan",
+   "samjiyon",
+   "shahrida",
+   "surat",
+   "suratga",
+   "togi",
+   "tushdi",
+   "ulkan",
+   "yangi",
+   "yaqin",
+   "yaqinidagi"
   ]
  }
 ]

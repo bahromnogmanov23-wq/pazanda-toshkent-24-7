@@ -1,13 +1,5 @@
 [
  {
-  "prefiks": "afsuskiorzuimgaetdim",
-  "sozlar": [
-   "afsuski",
-   "etdim",
-   "orzuimga"
-  ]
- },
- {
   "prefiks": "ohangaronyolidamudhishavariyasodirbolganiaytilmoqdaohangaron",
   "sozlar": [
    "avariya",
@@ -13988,6 +13980,45 @@
    "shifokorlarga",
    "tolov",
    "ustama"
+  ]
+ },
+ {
+  "prefiks": "suvdanqarzibolsaendisvetuchuntolayolmasligingiz",
+  "sozlar": [
+   "2027",
+   "amalga",
+   "avtomatik",
+   "bajarilmasa",
+   "belgilangan",
+   "bolsa",
+   "boshlab",
+   "boyicha",
+   "elektr",
+   "endi",
+   "energiyasi",
+   "hujjatidagi",
+   "ichimlik",
+   "ijro",
+   "ixtiyoriy",
+   "muddatda",
+   "mumkin",
+   "olmasligingiz",
+   "oqova",
+   "oshirishi",
+   "qarzdorlik",
+   "qarzdorning",
+   "qarzi",
+   "ravishda",
+   "suvdan",
+   "suvi",
+   "svet",
+   "talablar",
+   "tolay",
+   "tolovlarni",
+   "uchun",
+   "xizmatlari",
+   "yanvardan",
+   "yuzasidan"
   ]
  }
 ]

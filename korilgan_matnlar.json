@@ -1,26 +1,5 @@
 [
  {
-  "prefiks": "toshkentshahrinitoshkentviloyatibilanboglovchiyangiavtobus",
-  "sozlar": [
-   "avtobus",
-   "bilan",
-   "boglovchi",
-   "ishga",
-   "korsatadi",
-   "orta",
-   "shahrini",
-   "sigimli",
-   "toshkent",
-   "tushirildi",
-   "viloyati",
-   "xizmat",
-   "yangi",
-   "yonalishda",
-   "yonalishi",
-   "zamonaviy"
-  ]
- },
- {
   "prefiks": "netanyahuerongayangizarbalarberishuchunkuchibilan",
   "sozlar": [
    "aqsh",
@@ -13999,6 +13978,44 @@
    "yangi",
    "yaqinlaringizni",
    "yaxshi"
+  ]
+ },
+ {
+  "prefiks": "barchatashkilotlardaoyliklardekabrgachatoliqtolanadiagaroylik",
+  "sozlar": [
+   "agar",
+   "avval",
+   "barcha",
+   "bayram",
+   "belgilangan",
+   "berilishi",
+   "dekabrdan",
+   "dekabrgacha",
+   "ertaga",
+   "haqi",
+   "kelsa",
+   "kodeksining",
+   "kunlariga",
+   "mehnat",
+   "moddasida",
+   "murabbiylarga",
+   "oldin",
+   "olish",
+   "oqituvchi",
+   "otkazilishi",
+   "oylik",
+   "oyliklar",
+   "sababli",
+   "sanasi",
+   "shart",
+   "tashkilotlarda",
+   "togri",
+   "tolab",
+   "tolanadi",
+   "tolash",
+   "toliq",
+   "xodimlarning",
+   "yoki"
   ]
  }
 ]

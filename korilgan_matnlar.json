@@ -1,28 +1,5 @@
 [
  {
-  "prefiks": "aqshkongressmenlaridanguruhiputinnimamlakatgakiritmasliknisoradikongressmenlar",
-  "sozlar": [
-   "aqsh",
-   "bunga",
-   "eronga",
-   "guruhi",
-   "kiritmaslikni",
-   "kongressmenlar",
-   "kongressmenlaridan",
-   "korsatayotgan",
-   "korsatmoqda",
-   "mamlakatga",
-   "putinni",
-   "qilib",
-   "rossiyaning",
-   "sabab",
-   "soradi",
-   "ukrainadagi",
-   "urushi",
-   "yordamini"
-  ]
- },
- {
   "prefiks": "sindorovdommarajugaqarshipartiyadurangbilantugaditoshkent",
   "sozlar": [
    "bahs",
@@ -14019,6 +13996,24 @@
    "yangi",
    "yaqin",
    "yaqinidagi"
+  ]
+ },
+ {
+  "prefiks": "surxonqoriqxonasidayildajayronlarpaydobolditurkmanistonhududidan",
+  "sozlar": [
+   "boldi",
+   "bosh",
+   "hududidan",
+   "jayron",
+   "jayronlar",
+   "kochib",
+   "otdi",
+   "paydo",
+   "qoriqxonaga",
+   "qoriqxonasida",
+   "surxon",
+   "turkmaniston",
+   "yilda"
   ]
  }
 ]

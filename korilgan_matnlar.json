@@ -1,40 +1,5 @@
 [
  {
-  "prefiks": "ozbekistondakoksakivirusiboyicharasmiyaxborotberildisanepidqomita",
-  "sozlar": [
-   "alomatlari",
-   "asosiy",
-   "axborot",
-   "barqaror",
-   "berildi",
-   "bilan",
-   "bogliq",
-   "bolib",
-   "boyicha",
-   "choralarini",
-   "ekanini",
-   "enteroviruslar",
-   "epidemiologik",
-   "eslatdi",
-   "guruhiga",
-   "kasallikning",
-   "koksaki",
-   "malum",
-   "mansub",
-   "nazorat",
-   "ostida",
-   "ozbekistonda",
-   "qildi",
-   "qomita",
-   "rasmiy",
-   "sanepidqomita",
-   "saqlanish",
-   "undan",
-   "vaziyat",
-   "virusi"
-  ]
- },
- {
   "prefiks": "yaponiyadaakkumulyatorlitopdanketmamartauzildiyaponiyaningmudofaa",
   "sozlar": [
    "agentligi",
@@ -14060,6 +14025,15 @@
    "uning",
    "yadro",
    "yadroviy"
+  ]
+ },
+ {
+  "prefiks": "tashkilotdaqisqartirishelonqilindi",
+  "sozlar": [
+   "elon",
+   "qilindi",
+   "qisqartirish",
+   "tashkilotda"
   ]
  }
 ]

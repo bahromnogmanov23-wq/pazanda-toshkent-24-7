@@ -1,20 +1,5 @@
 [
  {
-  "prefiks": "ayolingizdanpulniayamangkeraklijoylargayuboribqoyamizkanaliga",
-  "sozlar": [
-   "ayamang",
-   "ayolingizdan",
-   "boling",
-   "joylarga",
-   "kanaliga",
-   "kerakli",
-   "obuna",
-   "pulni",
-   "qoyamiz",
-   "yuborib"
-  ]
- },
- {
   "prefiks": "bayraktarakinciorkatorpedasinidengizgatashladiturkiyaningsaros",
   "sozlar": [
    "ajralib",
@@ -14016,6 +14001,19 @@
    "urushlar",
    "yilda",
    "zarba"
+  ]
+ },
+ {
+  "prefiks": "erondronibogdoddagiiroqaqshelchixonasigakelibtushdi",
+  "sozlar": [
+   "aqsh",
+   "bogdoddagi",
+   "droni",
+   "elchixonasiga",
+   "eron",
+   "iroq",
+   "kelib",
+   "tushdi"
   ]
  }
 ]

@@ -1,41 +1,5 @@
 [
  {
-  "prefiks": "turkiyadaharbiyvertolyotqulashioqibatidabeshkishihalok",
-  "sozlar": [
-   "agentligiga",
-   "anadolu",
-   "barchasi",
-   "besh",
-   "boldi",
-   "bolgan",
-   "bolganlarning",
-   "halok",
-   "harbiy",
-   "havo",
-   "hodisa",
-   "ichida",
-   "ikkinchi",
-   "kishi",
-   "kora",
-   "kuchlariga",
-   "oqibatida",
-   "oquv",
-   "organilmoqda",
-   "parvozi",
-   "quladi",
-   "qulashi",
-   "sabablari",
-   "sodir",
-   "tegishli",
-   "turkiya",
-   "turkiyada",
-   "vaqtida",
-   "vertolyot",
-   "vertolyoti",
-   "xizmatchilar"
-  ]
- },
- {
   "prefiks": "yoshavstralopitekjagidabugungistomatologlargatanishbortmalartopildi",
   "sozlar": [
    "afrikada",
@@ -14015,6 +13979,41 @@
    "vatandoshlarimiz",
    "vatanni",
    "xitoy"
+  ]
+ },
+ {
+  "prefiks": "erondaaqshisroilningturarjoylargaberganhavozarbalari",
+  "sozlar": [
+   "agentligiga",
+   "aqsh",
+   "axborot",
+   "ayol",
+   "bergan",
+   "bola",
+   "boldi",
+   "eron",
+   "eronda",
+   "fors",
+   "halok",
+   "haqda",
+   "havo",
+   "ikki",
+   "isroilning",
+   "joylarga",
+   "kengashi",
+   "kishi",
+   "malum",
+   "ogir",
+   "oqibatida",
+   "qildi",
+   "raisi",
+   "tibbiyot",
+   "tort",
+   "turar",
+   "yana",
+   "yaralandi",
+   "yoshli",
+   "zarbalari"
   ]
  }
 ]
